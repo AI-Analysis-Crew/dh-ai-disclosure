@@ -88,7 +88,7 @@
 					<li><code>&lt;section aria-labelledby="..."&gt;</code> linking sections to their headings</li>
 					<li><code>&lt;ul role="list"&gt;</code> for explicit list semantics</li>
 					<li>Semantic table markup with <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, <code>&lt;th scope="col"&gt;</code> (and <code>scope="row"</code> for the row headers of the heatmap table)</li>
-					<li>A description list (<code>&lt;dl&gt;</code>, with <code>&lt;dt&gt;</code> and <code>&lt;dd&gt;</code>) on the <a href="bibliography.html">Bibliography page</a> and the <a href="disclosure-policies.html">Disclosure Policies page</a>, so each reference or organization is programmatically paired with its description</li>
+					<li>A description list (<code>&lt;dl&gt;</code>, with <code>&lt;dt&gt;</code> and <code>&lt;dd&gt;</code>) on the <a href="bibliography.html">Bibliography page</a> and the <a href="disclosure-policies.html">AI Disclosure Policies page</a>, so each reference or organization is programmatically paired with its description</li>
 				</ul>
 			</section>
 
@@ -108,9 +108,9 @@
 					<li><code>.sr-only</code> utility class (1px clip, off-screen positioning)</li>
 					<li>A data table for every interactive graph on the <a href="graphs-analysis.html">Graphs/Analysis page</a>: screen readers can read it in place while a "Show data table on screen" button displays it onscreen. The Sankey graph on the <a href="../index.html">homepage</a> has only a text description (<code>aria-label</code>). The same graph with its data tables appears on the Graphs/Analysis page.</li>
 					<li>A caption above each data table, outside the table, so it stays visible when the table scrolls sideways. Each table is named with <code>aria-label</code></li>
-					<li>The lists on the Bibliography and Disclosure Policies pages are announced with their number of entries, and each description is read directly after the reference or organization it belongs to</li>
+					<li>The lists on the <a href="bibliography.html">Bibliography</a> and <a href="disclosure-policies.html">AI Disclosure Policies</a> pages are announced with their number of entries, and each description is read directly after the reference or organization it belongs to</li>
 					<li>Reference titles and organization names in a language other than English are marked with a <code>lang</code> attribute (for example <code>lang="de"</code> on a German journal name and <code>lang="it"</code> on an Italian organization name) so assistive technology and translation tools can identify the language</li>
-					<li>Each link in the <a href="bibliography.html">Bibliography</a> and in the <a href="../index.html#works-cited">Works Cited</a> list on the homepage, and in the Organizations list on the <a href="disclosure-policies.html">Disclosure Policies</a> page, opens in a new tab and says so in its accessible name (for example, "(opens in new tab)")</li>
+					<li>Each link in the <a href="bibliography.html">Bibliography</a> and in the <a href="../index.html#works-cited">Works Cited</a> list on the homepage, and in the Organizations list on the <a href="disclosure-policies.html">AI Disclosure Policies</a> page, opens in a new tab and says so in its accessible name (for example, "(opens in new tab)")</li>
 				</ul>
 			</section>
 
@@ -167,7 +167,7 @@
 				<h3 id="touch-device">Touch Device Accessibility</h3>
 				<ul role="list">
 					<li><code>window.matchMedia('(any-hover: hover)')</code> detection for hover capability</li>
-					<li>Tap-to-toggle info panels replacing tooltips on touch-only devices, on all seven graphs on the Graphs/Analysis page and on the homepage Sankey graph</li>
+					<li>Tap-to-toggle info panels replacing tooltips on touch-only devices, on all seven graphs on the <a href="graphs-analysis.html">Graphs/Analysis page</a> and on the homepage Sankey graph (on the <a href="../index.html">homepage</a>)</li>
 					<li><code>hovermode: false</code> on Plotly charts for touch devices</li>
 					<li>Adequate touch target sizing on mobile nav items</li>
 				</ul>
@@ -226,7 +226,7 @@
 				<h3 id="navigation">Navigation</h3>
 				<ul role="list">
 					<li>Mobile hamburger menu with <code>aria-label</code>, overlay dismiss, and close button</li>
-					<li>"Menu" box at the top of the Home, Graphs/Analysis, Disclosure Policies, and Accessibility pages for in-page section navigation</li>
+					<li>"Menu" box at the top of the <a href="../index.html">Home</a>, <a href="graphs-analysis.html">Graphs/Analysis</a>, <a href="disclosure-policies.html">AI Disclosure Policies</a>, and <a href="#accessibility">Accessibility</a> pages for in-page section navigation</li>
 					<li>Plotly mode bar hidden (<code>displayModeBar: false</code>) to reduce UI clutter</li>
 				</ul>
 			</section>
