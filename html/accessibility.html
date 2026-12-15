@@ -96,7 +96,7 @@
 				<h3 id="aria-attributes">ARIA Attributes</h3>
 				<ul role="list">
 					<li><code>aria-label</code> on all external links, email links, chart containers, and interactive buttons</li>
-					<li><code>aria-expanded</code> on the hamburger menu button and on the "Show data table on screen" buttons (with <code>aria-controls</code> pointing to the corresponding tables), toggled dynamically via JS</li>
+					<li><code>aria-expanded</code> on the hamburger menu button and on the "Show data table(s) on screen" buttons (with <code>aria-controls</code> pointing to the corresponding tables), toggled dynamically via JS</li>
 					<li><code>role="img"</code> with descriptive <code>aria-label</code> on Plotly chart containers</li>
 					<li><code>aria-labelledby</code> connecting <code>&lt;main&gt;</code> and <code>&lt;section&gt;</code> elements to their headings</li>
 				</ul>
@@ -106,7 +106,7 @@
 				<h3 id="screen-reader">Screen Reader Support</h3>
 				<ul role="list">
 					<li><code>.sr-only</code> utility class (1px clip, off-screen positioning)</li>
-					<li>A data table for every interactive graph on the <a href="graphs-analysis.html">Graphs/Analysis page</a>: screen readers can read it in place while a "Show data table on screen" button displays it onscreen. The Sankey graph on the <a href="../index.html">homepage</a> has only a text description (<code>aria-label</code>). The same graph with its data tables appears on the Graphs/Analysis page.</li>
+					<li>A data table for every interactive graph on the <a href="graphs-analysis.html">Graphs/Analysis page</a>: screen readers can read it in place while a "Show data table(s) on screen" button displays it onscreen. The Sankey graph on the <a href="../index.html">homepage</a> has only a text description (<code>aria-label</code>). The same graph with its data tables appears on the Graphs/Analysis page.</li>
 					<li>A caption above each data table, outside the table, so it stays visible when the table scrolls sideways. Each table is named with <code>aria-label</code></li>
 					<li>The lists on the <a href="bibliography.html">Bibliography</a> and <a href="disclosure-policies.html">AI Disclosure Policies</a> pages are announced with their number of entries, and each description is read directly after the reference or organization it belongs to</li>
 					<li>Reference titles and organization names in a language other than English are marked with a <code>lang</code> attribute (for example <code>lang="de"</code> on a German journal name and <code>lang="it"</code> on an Italian organization name) so assistive technology and translation tools can identify the language</li>
@@ -234,7 +234,7 @@
 			<section aria-labelledby="limitations">
 				<h3 id="limitations">Limitations</h3>
 				<ul role="list">
-					<li>The hover tooltips on the graphs are not keyboard-accessible. However, the data tables provided with each graph contain the same information and can be viewed with the "Show data table on screen" button or read with a screen reader.</li>
+					<li>The hover tooltips on the graphs are not keyboard-accessible. However, the data tables provided with each graph contain the same information and can be viewed with the "Show data table(s) on screen" button or read with a screen reader.</li>
 				</ul>
 			</section>
 		</main>
