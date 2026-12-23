@@ -1227,14 +1227,8 @@ h1#introduction {
         display: flex;
         justify-content: center;
         align-items: center;
-        position: relative;
+        gap: 1rem;
         margin-bottom: 1.4rem;
-    }
-
-    .q6-filter-row label {
-        position: absolute;
-        right: calc(100% + 1rem);
-        white-space: nowrap;
     }
 }
 
@@ -1396,14 +1390,8 @@ h1#introduction {
         display: flex;
         justify-content: center;
         align-items: center;
-        position: relative;
+        gap: 1rem;
         margin-bottom: 1.4rem;
-    }
-
-    .q13-filter-row label {
-        position: absolute;
-        right: calc(100% + 1rem);
-        white-space: nowrap;
     }
 }
 
@@ -1425,6 +1413,12 @@ h1#introduction {
     .q13-filter-row label {
         position: static;
     }
+}
+
+/* Second copy of the filter, above the Q14 chart. The 3rem top margin is
+   kept at every breakpoint so the gap does not collapse on narrow screens. */
+.q13-filter-container-second {
+    margin-top: 3rem;
 }
 
 .q13-filter-row label {
@@ -1644,14 +1638,8 @@ h1#introduction {
         display: flex;
         justify-content: center;
         align-items: center;
-        position: relative;
+        gap: 1rem;
         margin-bottom: 1.4rem;
-    }
-
-    .q15-filter-row label {
-        position: absolute;
-        right: calc(100% + 1rem);
-        white-space: nowrap;
     }
 }
 
