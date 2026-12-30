@@ -560,8 +560,8 @@ nav ul li a,
     overflow: hidden;
 }
 
-/* Mobile nav (below 992px) */
-@media (max-width: 991px) {
+/* Mobile nav (below 1200px) */
+@media (max-width: 1199px) {
     [data-include="nav"] {
         padding: 0.75rem 1rem;
     }

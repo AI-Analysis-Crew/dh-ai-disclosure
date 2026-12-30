@@ -8,8 +8,13 @@
        <priority>1.0000</priority>
   </url>
   <url>
-       <loc>https://ai-analysis-crew.github.io/dh-ai-disclosure/html/graphs-analysis.html</loc>
-       <lastmod>2026-10-14T23:43:52+00:00</lastmod>
+       <loc>https://ai-analysis-crew.github.io/dh-ai-disclosure/html/graphs-analysis-1.html</loc>
+       <lastmod>2026-12-30T19:03:03+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://ai-analysis-crew.github.io/dh-ai-disclosure/html/graphs-analysis-2.html</loc>
+       <lastmod>2026-12-30T19:03:03+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
